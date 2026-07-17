@@ -1,6 +1,6 @@
 # 🚀 Lumoro Assistant
 
-Lumoro Assistant is an intelligent AI-powered chatbot built using **LangGraph**, **LangChain**, **Groq LLMs**, and **Streamlit**. The project combines conversational AI, persistent memory, tool calling, internet search, weather retrieval, and agentic workflows into a single modern assistant inspired by Apple's clean and minimal design philosophy.
+Lumoro Assistant is an intelligent AI-powered chatbot built using **LangGraph**, **LangChain**, **Groq LLMs**, and **Streamlit**. The project combines conversational AI, persistent memory, tool calling, internet search, weather retrieval, and agentic workflows into a single modern assistant inspired by Apples clean and minimal design philosophy.
 
 ## ✨ Features
 
